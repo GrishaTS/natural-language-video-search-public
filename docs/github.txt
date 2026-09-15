@@ -1,1 +1,1 @@
-https://github.com/GrishaTS/natural-language-video-search-system
+https://github.com/GrishaTS/natural-language-video-search
